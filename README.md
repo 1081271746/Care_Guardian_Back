@@ -1,5 +1,7 @@
 # CareGuardian · API (backend)
 
+Nota: La Apikey Groq no tiene recursos para completar la acción, por lo tanto no puedo validar si funciona o no la API
+
 Sistema de acompañamiento y seguimiento para cuidadores de adultos mayores.
 Este repositorio contiene la API REST (FastAPI + PostgreSQL + Groq). La interfaz
 web está en [Care_Guardian_Front](https://github.com/1081271746/Care_Guardian_Front).
